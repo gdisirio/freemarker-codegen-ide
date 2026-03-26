@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+
+   <!-- Editor registration for .ftlc files -->
+   <extension point="org.eclipse.ui.editors">
+      <editor
+            id="org.freemarker.ide.eclipse.codefirst.editor"
+            name="FreeMarker Code-First Editor"
+            extensions="ftlc"
+            icon="icons/ftlc.png"
+            contributorClass="org.eclipse.ui.texteditor.BasicTextEditorActionContributor"
+            class="org.freemarker.ide.eclipse.codefirst.editor.CodeFirstEditor"
+            default="true">
+         <contentTypeBinding contentTypeId="org.freemarker.ide.eclipse.codefirst.ftlcContentType"/>
+      </editor>
+   </extension>
+
+   <!-- Content type for .ftlc files -->
+   <extension point="org.eclipse.core.contenttype.contentTypes">
+      <content-type
+            id="org.freemarker.ide.eclipse.codefirst.ftlcContentType"
+            name="FreeMarker Code-First Template"
+            base-type="org.eclipse.core.runtime.text"
+            file-extensions="ftlc"
+            priority="high">
+      </content-type>
+   </extension>
+
+   <!-- Document setup participant for partitioning -->
+   <extension point="org.eclipse.core.filebuffers.documentSetup">
+      <participant
+            class="org.freemarker.ide.eclipse.codefirst.editor.CodeFirstDocumentSetup"
+            contentTypeId="org.freemarker.ide.eclipse.codefirst.ftlcContentType"
+            extensions="ftlc">
+      </participant>
+   </extension>
+
+   <!-- Preference page -->
+   <extension point="org.eclipse.ui.preferencePages">
+      <page
+            id="org.freemarker.ide.eclipse.codefirst.preferences"
+            name="FreeMarker Code-First"
+            class="org.freemarker.ide.eclipse.codefirst.preferences.CodeFirstPreferencePage">
+      </page>
+   </extension>
+
+   <!-- Preference initializer -->
+   <extension point="org.eclipse.core.runtime.preferences">
+      <initializer class="org.freemarker.ide.eclipse.codefirst.preferences.PreferenceInitializer"/>
+   </extension>
+
+</plugin>
