@@ -101,6 +101,8 @@ public class CodeFirstReconcilingStrategy implements IReconcilingStrategy, IReco
         } catch (Exception e) {
             // Marker operations can fail if file is out of sync
         }
+
+        editor.refreshOutline();
     }
 
     private IFile getFile() {

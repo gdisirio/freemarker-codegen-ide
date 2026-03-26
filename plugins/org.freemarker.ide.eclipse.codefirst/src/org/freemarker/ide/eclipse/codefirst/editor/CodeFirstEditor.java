@@ -74,6 +74,15 @@ public class CodeFirstEditor extends TextEditor {
         return getSourceViewer();
     }
 
+    /**
+     * Triggers an outline refresh. Safe to call from any thread.
+     */
+    public void refreshOutline() {
+        if (outlinePage != null) {
+            org.eclipse.swt.widgets.Display.getDefault().asyncExec(() -> outlinePage.refresh());
+        }
+    }
+
     @Override
     public void dispose() {
         colorManager.dispose();

@@ -7,7 +7,6 @@
       <editor
             id="org.freemarker.ide.eclipse.codefirst.editor"
             name="FreeMarker Code-First Editor"
-            extensions="ftlc"
             icon="icons/ftlc.png"
             contributorClass="org.eclipse.ui.texteditor.BasicTextEditorActionContributor"
             class="org.freemarker.ide.eclipse.codefirst.editor.CodeFirstEditor"
