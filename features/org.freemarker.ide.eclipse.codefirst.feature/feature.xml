@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.freemarker.ide.eclipse.codefirst.feature"
+      label="FreeMarker Code-First Editor"
+      version="1.0.0.qualifier"
+      provider-name="FreeMarker Code-First">
+
+   <description>
+      Eclipse editor for FreeMarker Code-First templates (.ftlc) with syntax highlighting, validation, and outline.
+   </description>
+
+   <license url="">
+      Apache License 2.0
+   </license>
+
+   <plugin
+         id="org.freemarker.ide.eclipse.codefirst"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+</feature>

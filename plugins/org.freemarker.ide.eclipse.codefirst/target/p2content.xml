@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<units size='1'>
+  <unit id='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617' generation='2'>
+    <update id='org.freemarker.ide.eclipse.codefirst' range='[0.0.0,1.0.0.202603260617)' severity='0'/>
+    <properties size='6'>
+      <property name='org.eclipse.equinox.p2.name' value='FreeMarker Code-First Editor'/>
+      <property name='org.eclipse.equinox.p2.provider' value='FreeMarker Code-First'/>
+      <property name='maven-groupId' value='org.freemarker.ide'/>
+      <property name='maven-artifactId' value='org.freemarker.ide.eclipse.codefirst'/>
+      <property name='maven-version' value='1.0.0-SNAPSHOT'/>
+      <property name='maven-type' value='eclipse-plugin'/>
+    </properties>
+    <provides size='5'>
+      <provided namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617'/>
+      <provided namespace='osgi.bundle' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617'/>
+      <provided namespace='java.package' name='org.freemarker.ide.eclipse.codefirst' version='0.0.0'/>
+      <provided namespace='osgi.identity' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617'>
+        <properties size='1'>
+          <property name='type' value='osgi.bundle'/>
+        </properties>
+      </provided>
+      <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
+    </provides>
+    <requires size='9'>
+      <required namespace='osgi.bundle' name='org.eclipse.ui' range='0.0.0'/>
+      <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
+      <required namespace='osgi.bundle' name='org.eclipse.jface.text' range='0.0.0'/>
+      <required namespace='osgi.bundle' name='org.eclipse.ui.editors' range='0.0.0'/>
+      <required namespace='osgi.bundle' name='org.eclipse.ui.workbench.texteditor' range='0.0.0'/>
+      <required namespace='osgi.bundle' name='org.eclipse.core.resources' range='0.0.0'/>
+      <required namespace='osgi.bundle' name='org.eclipse.ui.views' range='0.0.0'/>
+      <required namespace='osgi.bundle' name='org.eclipse.ui.ide' range='0.0.0'/>
+      <requiredProperties namespace='osgi.ee' match='(&amp;(osgi.ee=JavaSE)(version=17))'>
+        <description>
+          org.freemarker.ide.eclipse.codefirst
+        </description>
+      </requiredProperties>
+    </requires>
+    <artifacts size='1'>
+      <artifact classifier='osgi.bundle' id='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617'/>
+    </artifacts>
+    <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
+    <touchpointData size='1'>
+      <instructions size='1'>
+        <instruction key='manifest'>
+          Bundle-SymbolicName: org.freemarker.ide.eclipse.codefirst;singleton:=true&#xA;Bundle-Version: 1.0.0.202603260617&#xA;
+        </instruction>
+      </instructions>
+    </touchpointData>
+  </unit>
+</units>
