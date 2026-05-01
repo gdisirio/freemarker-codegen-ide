@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <site>
-   <feature id="org.freemarker.ide.eclipse.codefirst.feature" version="0.0.0">
+   <description name="FreeMarker Code-First Update Site">
+      Eclipse update site for the FreeMarker Code-First Editor.
+   </description>
+   <feature url="features/org.freemarker.ide.eclipse.codefirst.feature_1.0.0.qualifier.jar"
+            id="org.freemarker.ide.eclipse.codefirst.feature" version="1.0.0.qualifier">
       <category name="freemarker-codefirst"/>
    </feature>
-
    <category-def name="freemarker-codefirst" label="FreeMarker Code-First Editor">
       <description>
          Eclipse editor for FreeMarker Code-First templates (.ftlc).
