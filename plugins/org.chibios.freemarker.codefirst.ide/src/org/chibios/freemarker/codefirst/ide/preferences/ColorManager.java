@@ -1,4 +1,4 @@
-package org.freemarker.ide.eclipse.codefirst.preferences;
+package org.chibios.freemarker.codefirst.ide.preferences;
 
 import java.util.HashMap;
 import java.util.Map;

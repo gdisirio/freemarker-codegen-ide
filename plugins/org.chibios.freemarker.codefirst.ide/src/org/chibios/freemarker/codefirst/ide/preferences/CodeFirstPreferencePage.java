@@ -1,10 +1,10 @@
-package org.freemarker.ide.eclipse.codefirst.preferences;
+package org.chibios.freemarker.codefirst.ide.preferences;
 
 import org.eclipse.jface.preference.ColorFieldEditor;
 import org.eclipse.jface.preference.FieldEditorPreferencePage;
 import org.eclipse.ui.IWorkbench;
 import org.eclipse.ui.IWorkbenchPreferencePage;
-import org.freemarker.ide.eclipse.codefirst.Plugin;
+import org.chibios.freemarker.codefirst.ide.Plugin;
 
 /**
  * Preference page for syntax coloring settings.

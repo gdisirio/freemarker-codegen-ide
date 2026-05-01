@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feature
-      id="org.freemarker.ide.eclipse.codefirst.feature"
+      id="org.chibios.freemarker.codefirst.ide.feature"
       label="FreeMarker Code-First Editor"
       version="1.0.0.qualifier"
       provider-name="FreeMarker Code-First">
@@ -39,7 +39,7 @@ limitations under the License.
    </requires>
 
    <plugin
-         id="org.freemarker.ide.eclipse.codefirst"
+         id="org.chibios.freemarker.codefirst.ide"
          download-size="0"
          install-size="0"
          version="0.0.0"

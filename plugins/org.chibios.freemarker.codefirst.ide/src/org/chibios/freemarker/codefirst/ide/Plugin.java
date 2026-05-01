@@ -1,11 +1,11 @@
-package org.freemarker.ide.eclipse.codefirst;
+package org.chibios.freemarker.codefirst.ide;
 
 import org.eclipse.ui.plugin.AbstractUIPlugin;
 import org.osgi.framework.BundleContext;
 
 public class Plugin extends AbstractUIPlugin {
 
-    public static final String PLUGIN_ID = "org.freemarker.ide.eclipse.codefirst";
+    public static final String PLUGIN_ID = "org.chibios.freemarker.codefirst.ide";
 
     private static Plugin instance;
 

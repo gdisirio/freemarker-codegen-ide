@@ -1,4 +1,4 @@
-package org.freemarker.ide.eclipse.codefirst.editor;
+package org.chibios.freemarker.codefirst.ide.editor;
 
 import org.eclipse.jface.text.IDocument;
 import org.eclipse.jface.text.IDocumentExtension3;
@@ -7,8 +7,8 @@ import org.eclipse.jface.text.rules.FastPartitioner;
 import org.eclipse.jface.text.source.ISourceViewer;
 import org.eclipse.ui.editors.text.TextEditor;
 import org.eclipse.ui.views.contentoutline.IContentOutlinePage;
-import org.freemarker.ide.eclipse.codefirst.outline.CodeFirstOutlinePage;
-import org.freemarker.ide.eclipse.codefirst.preferences.ColorManager;
+import org.chibios.freemarker.codefirst.ide.outline.CodeFirstOutlinePage;
+import org.chibios.freemarker.codefirst.ide.preferences.ColorManager;
 
 /**
  * Main editor for .ftlc files.

@@ -1,4 +1,4 @@
-package org.freemarker.ide.eclipse.codefirst.editor;
+package org.chibios.freemarker.codefirst.ide.editor;
 
 import org.eclipse.jface.text.IDocument;
 import org.eclipse.jface.text.TextAttribute;
@@ -14,7 +14,7 @@ import org.eclipse.jface.text.source.ISourceViewer;
 import org.eclipse.jface.text.source.SourceViewerConfiguration;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.graphics.Color;
-import org.freemarker.ide.eclipse.codefirst.preferences.ColorManager;
+import org.chibios.freemarker.codefirst.ide.preferences.ColorManager;
 
 /**
  * Source viewer configuration for the code-first editor.

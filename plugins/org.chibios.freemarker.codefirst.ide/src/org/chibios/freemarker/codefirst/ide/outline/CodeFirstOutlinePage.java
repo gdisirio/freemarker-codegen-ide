@@ -1,4 +1,4 @@
-package org.freemarker.ide.eclipse.codefirst.outline;
+package org.chibios.freemarker.codefirst.ide.outline;
 
 import java.io.StringReader;
 import java.util.ArrayList;
@@ -13,7 +13,7 @@ import org.eclipse.jface.viewers.SelectionChangedEvent;
 import org.eclipse.jface.viewers.TreeViewer;
 import org.eclipse.swt.widgets.Composite;
 import org.eclipse.ui.views.contentoutline.ContentOutlinePage;
-import org.freemarker.ide.eclipse.codefirst.editor.CodeFirstEditor;
+import org.chibios.freemarker.codefirst.ide.editor.CodeFirstEditor;
 
 import freemarker.core.ParseException;
 import freemarker.core.TemplateElement;

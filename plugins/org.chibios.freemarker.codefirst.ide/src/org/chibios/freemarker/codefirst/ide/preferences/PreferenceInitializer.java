@@ -1,10 +1,10 @@
-package org.freemarker.ide.eclipse.codefirst.preferences;
+package org.chibios.freemarker.codefirst.ide.preferences;
 
 import org.eclipse.core.runtime.preferences.AbstractPreferenceInitializer;
 import org.eclipse.jface.preference.IPreferenceStore;
 import org.eclipse.jface.preference.PreferenceConverter;
 import org.eclipse.swt.graphics.RGB;
-import org.freemarker.ide.eclipse.codefirst.Plugin;
+import org.chibios.freemarker.codefirst.ide.Plugin;
 
 /**
  * Initializes default color preferences.

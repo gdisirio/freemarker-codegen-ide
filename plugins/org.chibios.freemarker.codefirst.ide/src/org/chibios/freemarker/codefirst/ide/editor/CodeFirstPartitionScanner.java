@@ -1,4 +1,4 @@
-package org.freemarker.ide.eclipse.codefirst.editor;
+package org.chibios.freemarker.codefirst.ide.editor;
 
 import org.eclipse.jface.text.IDocument;
 import org.eclipse.jface.text.rules.ICharacterScanner;
@@ -14,7 +14,7 @@ import org.eclipse.jface.text.rules.Token;
  */
 public class CodeFirstPartitionScanner extends RuleBasedPartitionScanner {
 
-    public static final String PARTITIONING = "org.freemarker.ide.eclipse.codefirst.partitioning";
+    public static final String PARTITIONING = "org.chibios.freemarker.codefirst.ide.partitioning";
 
     public static final String SINGLE_LINE_COMMENT = "__cf_single_line_comment";
     public static final String MULTI_LINE_COMMENT = "__cf_multi_line_comment";

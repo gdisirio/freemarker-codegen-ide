@@ -1,4 +1,4 @@
-package org.freemarker.ide.eclipse.codefirst.editor;
+package org.chibios.freemarker.codefirst.ide.editor;
 
 import java.io.StringReader;
 

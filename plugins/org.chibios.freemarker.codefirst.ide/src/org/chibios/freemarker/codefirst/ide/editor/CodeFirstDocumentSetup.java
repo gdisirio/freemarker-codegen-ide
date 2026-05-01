@@ -1,4 +1,4 @@
-package org.freemarker.ide.eclipse.codefirst.editor;
+package org.chibios.freemarker.codefirst.ide.editor;
 
 import org.eclipse.core.filebuffers.IDocumentSetupParticipant;
 import org.eclipse.jface.text.IDocument;

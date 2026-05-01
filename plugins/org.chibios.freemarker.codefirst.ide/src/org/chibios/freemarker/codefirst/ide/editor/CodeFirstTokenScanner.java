@@ -1,4 +1,4 @@
-package org.freemarker.ide.eclipse.codefirst.editor;
+package org.chibios.freemarker.codefirst.ide.editor;
 
 import java.util.HashSet;
 import java.util.Set;
@@ -14,7 +14,7 @@ import org.eclipse.jface.text.rules.WordRule;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.graphics.Color;
 import org.eclipse.swt.widgets.Display;
-import org.freemarker.ide.eclipse.codefirst.preferences.ColorManager;
+import org.chibios.freemarker.codefirst.ide.preferences.ColorManager;
 
 /**
  * Token scanner for the default (code) partition of .ftlc files.

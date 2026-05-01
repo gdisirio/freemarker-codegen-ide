@@ -1,9 +1,9 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: FreeMarker Code-First Editor
-Bundle-SymbolicName: org.freemarker.ide.eclipse.codefirst;singleton:=true
+Bundle-SymbolicName: org.chibios.freemarker.codefirst.ide;singleton:=true
 Bundle-Version: 1.0.0.qualifier
-Bundle-Activator: org.freemarker.ide.eclipse.codefirst.Plugin
+Bundle-Activator: org.chibios.freemarker.codefirst.ide.Plugin
 Bundle-Vendor: FreeMarker Code-First
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
@@ -17,4 +17,4 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Bundle-ClassPath: .,
  lib/freemarker-codegen.jar
-Export-Package: org.freemarker.ide.eclipse.codefirst
+Export-Package: org.chibios.freemarker.codefirst.ide
