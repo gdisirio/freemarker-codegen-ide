@@ -68,8 +68,18 @@ public class CodeFirstTokenScanner extends RuleBasedScanner {
         KEYWORDS.add("visit");
         KEYWORDS.add("recurse");
         KEYWORDS.add("fallback");
+        KEYWORDS.add("read");
+        KEYWORDS.add("readln");
         KEYWORDS.add("as");
         KEYWORDS.add("using");
+        KEYWORDS.add("to");
+        KEYWORDS.add("from");
+        KEYWORDS.add("all");
+
+        // Predefined stream targets
+        KEYWORDS.add("stdin");
+        KEYWORDS.add("stdout");
+        KEYWORDS.add("stderr");
 
         // Boolean literals
         KEYWORDS.add("true");

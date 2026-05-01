@@ -39,7 +39,7 @@ repositories/file\:_home_giovanni_Projects_freemarker-codegen-ide_site_target_re
 repositories/file\:_home_giovanni_Projects_freemarker-codegen-ide_site_target_repository/type=org.eclipse.equinox.p2.artifact.repository.simpleRepository
 repositories/file\:_home_giovanni_Projects_freemarker-codegen-ide_site_target_repository/uri=file\:/home/giovanni/Projects/freemarker-codegen-ide/site/target/repository/
 repositories/file\:_home_giovanni_Projects_freemarker-codegen-ide_site_target_repository/version=1
-repositories/file\:_resolution-context-artifacts@%252Fhome%252Fgiovanni%252FProjects%252Ffreemarker-codegen-ide%252Fsite/description=Read-only repository adapter for org.eclipse.tycho.repository.p2base.artifact.provider.CompositeArtifactProvider@718632b0
+repositories/file\:_resolution-context-artifacts@%252Fhome%252Fgiovanni%252FProjects%252Ffreemarker-codegen-ide%252Fsite/description=Read-only repository adapter for org.eclipse.tycho.repository.p2base.artifact.provider.CompositeArtifactProvider@1016cbb0
 repositories/file\:_resolution-context-artifacts@%252Fhome%252Fgiovanni%252FProjects%252Ffreemarker-codegen-ide%252Fsite/enabled=true
 repositories/file\:_resolution-context-artifacts@%252Fhome%252Fgiovanni%252FProjects%252Ffreemarker-codegen-ide%252Fsite/isSystem=false
 repositories/file\:_resolution-context-artifacts@%252Fhome%252Fgiovanni%252FProjects%252Ffreemarker-codegen-ide%252Fsite/provider=

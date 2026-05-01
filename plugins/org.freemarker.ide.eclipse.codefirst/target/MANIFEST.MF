@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: FreeMarker Code-First Editor
 Bundle-SymbolicName: org.freemarker.ide.eclipse.codefirst;singleton:=tru
  e
-Bundle-Version: 1.0.0.202603260617
+Bundle-Version: 1.0.0.202605011302
 Bundle-Activator: org.freemarker.ide.eclipse.codefirst.Plugin
 Bundle-Vendor: FreeMarker Code-First
 Require-Bundle: org.eclipse.ui,org.eclipse.core.runtime,org.eclipse.jfac

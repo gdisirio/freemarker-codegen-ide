@@ -962,41 +962,6 @@
         </instructions>
       </touchpointData>
     </unit>
-    <unit id='org.freemarker.ide.eclipse.codefirst.feature.feature.jar' version='1.0.0.202603260617'>
-      <properties size='7'>
-        <property name='org.eclipse.equinox.p2.name' value='FreeMarker Code-First Editor'/>
-        <property name='org.eclipse.equinox.p2.description' value='Eclipse editor for FreeMarker Code-First templates (.ftlc) with syntax highlighting, validation, and outline.'/>
-        <property name='org.eclipse.equinox.p2.provider' value='FreeMarker Code-First'/>
-        <property name='maven-groupId' value='org.freemarker.ide'/>
-        <property name='maven-artifactId' value='org.freemarker.ide.eclipse.codefirst.feature'/>
-        <property name='maven-version' value='1.0.0-SNAPSHOT'/>
-        <property name='maven-type' value='eclipse-feature'/>
-      </properties>
-      <provides size='3'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst.feature.feature.jar' version='1.0.0.202603260617'/>
-        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='feature' version='1.0.0'/>
-        <provided namespace='org.eclipse.update.feature' name='org.freemarker.ide.eclipse.codefirst.feature' version='1.0.0.202603260617'/>
-      </provides>
-      <filter>
-        (org.eclipse.update.install.features=true)
-      </filter>
-      <artifacts size='1'>
-        <artifact classifier='org.eclipse.update.feature' id='org.freemarker.ide.eclipse.codefirst.feature' version='1.0.0.202603260617'/>
-      </artifacts>
-      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
-      <touchpointData size='1'>
-        <instructions size='1'>
-          <instruction key='zipped'>
-            true
-          </instruction>
-        </instructions>
-      </touchpointData>
-      <licenses size='1'>
-        <license uri='' url=''>
-          Apache License 2.0
-        </license>
-      </licenses>
-    </unit>
     <unit id='org.w3c.dom.svg' version='1.1.0.v201011041433' singleton='false'>
       <update id='org.w3c.dom.svg' range='[0.0.0,1.1.0.v201011041433)' severity='0'/>
       <properties size='8'>
@@ -3935,6 +3900,41 @@
         </instructions>
       </touchpointData>
     </unit>
+    <unit id='org.freemarker.ide.eclipse.codefirst.feature.feature.jar' version='1.0.0.202605011302'>
+      <properties size='7'>
+        <property name='org.eclipse.equinox.p2.name' value='FreeMarker Code-First Editor'/>
+        <property name='org.eclipse.equinox.p2.description' value='Eclipse editor for FreeMarker Code-First templates (.ftlc) with syntax highlighting, validation, and outline.'/>
+        <property name='org.eclipse.equinox.p2.provider' value='FreeMarker Code-First'/>
+        <property name='maven-groupId' value='org.freemarker.ide'/>
+        <property name='maven-artifactId' value='org.freemarker.ide.eclipse.codefirst.feature'/>
+        <property name='maven-version' value='1.0.0-SNAPSHOT'/>
+        <property name='maven-type' value='eclipse-feature'/>
+      </properties>
+      <provides size='3'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst.feature.feature.jar' version='1.0.0.202605011302'/>
+        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='feature' version='1.0.0'/>
+        <provided namespace='org.eclipse.update.feature' name='org.freemarker.ide.eclipse.codefirst.feature' version='1.0.0.202605011302'/>
+      </provides>
+      <filter>
+        (org.eclipse.update.install.features=true)
+      </filter>
+      <artifacts size='1'>
+        <artifact classifier='org.eclipse.update.feature' id='org.freemarker.ide.eclipse.codefirst.feature' version='1.0.0.202605011302'/>
+      </artifacts>
+      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
+      <touchpointData size='1'>
+        <instructions size='1'>
+          <instruction key='zipped'>
+            true
+          </instruction>
+        </instructions>
+      </touchpointData>
+      <licenses size='1'>
+        <license uri='' url=''>
+          Apache License 2.0
+        </license>
+      </licenses>
+    </unit>
     <unit id='org.eclipse.equinox.p2.core' version='2.9.100.v20220310-1733' generation='2'>
       <update id='org.eclipse.equinox.p2.core' range='[0.0.0,2.9.100.v20220310-1733)' severity='0'/>
       <properties size='9'>
@@ -4347,9 +4347,9 @@
         <provided namespace='java.package' name='java.awt.desktop' version='0.0.0'/>
         <provided namespace='java.package' name='javax.imageio.plugins.jpeg' version='0.0.0'/>
         <provided namespace='java.package' name='javax.lang.model.type' version='0.0.0'/>
-        <provided namespace='java.package' name='javax.xml.transform.dom' version='0.0.0'/>
         <provided namespace='java.package' name='java.security.cert' version='0.0.0'/>
         <provided namespace='java.package' name='java.util.zip' version='0.0.0'/>
+        <provided namespace='java.package' name='javax.xml.transform.dom' version='0.0.0'/>
         <provided namespace='java.package' name='java.nio.file' version='0.0.0'/>
         <provided namespace='java.package' name='org.w3c.dom.views' version='0.0.0'/>
         <provided namespace='java.package' name='java.time' version='0.0.0'/>
@@ -4365,17 +4365,17 @@
         <provided namespace='java.package' name='com.sun.net.httpserver' version='0.0.0'/>
         <provided namespace='java.package' name='com.sun.jdi.connect' version='0.0.0'/>
         <provided namespace='java.package' name='org.w3c.dom.events' version='0.0.0'/>
-        <provided namespace='java.package' name='javax.swing.text.html' version='0.0.0'/>
         <provided namespace='java.package' name='javax.swing.plaf' version='0.0.0'/>
+        <provided namespace='java.package' name='javax.swing.text.html' version='0.0.0'/>
         <provided namespace='java.package' name='java.lang.foreign' version='0.0.0'/>
         <provided namespace='java.package' name='java.awt.datatransfer' version='0.0.0'/>
         <provided namespace='java.package' name='com.sun.jdi.event' version='0.0.0'/>
         <provided namespace='java.package' name='jdk.dynalink' version='0.0.0'/>
         <provided namespace='java.package' name='javax.swing.plaf.metal' version='0.0.0'/>
         <provided namespace='java.package' name='java.net.spi' version='0.0.0'/>
-        <provided namespace='java.package' name='javax.xml' version='0.0.0'/>
         <provided namespace='java.package' name='javax.swing.colorchooser' version='0.0.0'/>
         <provided namespace='java.package' name='java.util.logging' version='0.0.0'/>
+        <provided namespace='java.package' name='javax.xml' version='0.0.0'/>
         <provided namespace='java.package' name='jdk.dynalink.support' version='0.0.0'/>
         <provided namespace='java.package' name='javax.security.auth.x500' version='0.0.0'/>
         <provided namespace='java.package' name='java.util.stream' version='0.0.0'/>
@@ -4419,15 +4419,15 @@
         <provided namespace='java.package' name='java.time.format' version='0.0.0'/>
         <provided namespace='java.package' name='java.util.concurrent' version='0.0.0'/>
         <provided namespace='java.package' name='javax.security.auth.spi' version='0.0.0'/>
-        <provided namespace='java.package' name='java.rmi.server' version='0.0.0'/>
         <provided namespace='java.package' name='javax.sound.sampled' version='0.0.0'/>
-        <provided namespace='java.package' name='javax.xml.parsers' version='0.0.0'/>
+        <provided namespace='java.package' name='java.rmi.server' version='0.0.0'/>
         <provided namespace='java.package' name='javax.sql.rowset.serial' version='0.0.0'/>
+        <provided namespace='java.package' name='javax.xml.parsers' version='0.0.0'/>
         <provided namespace='java.package' name='javax.swing.plaf.synth' version='0.0.0'/>
         <provided namespace='java.package' name='javax.swing.plaf.basic' version='0.0.0'/>
         <provided namespace='java.package' name='javax.swing.tree' version='0.0.0'/>
-        <provided namespace='java.package' name='java.util.function' version='0.0.0'/>
         <provided namespace='java.package' name='javax.net' version='0.0.0'/>
+        <provided namespace='java.package' name='java.util.function' version='0.0.0'/>
         <provided namespace='java.package' name='java.awt.image.renderable' version='0.0.0'/>
         <provided namespace='java.package' name='jdk.dynalink.linker' version='0.0.0'/>
         <provided namespace='java.package' name='com.sun.nio.file' version='0.0.0'/>
@@ -4461,8 +4461,8 @@
         <provided namespace='java.package' name='javax.net.ssl' version='0.0.0'/>
         <provided namespace='java.package' name='java.rmi.registry' version='0.0.0'/>
         <provided namespace='java.package' name='javax.xml.stream.events' version='0.0.0'/>
-        <provided namespace='java.package' name='com.sun.java.accessibility.util' version='0.0.0'/>
         <provided namespace='java.package' name='javax.print.attribute' version='0.0.0'/>
+        <provided namespace='java.package' name='com.sun.java.accessibility.util' version='0.0.0'/>
         <provided namespace='java.package' name='javax.swing' version='0.0.0'/>
         <provided namespace='java.package' name='java.nio.file.attribute' version='0.0.0'/>
         <provided namespace='java.package' name='jdk.management.jfr' version='0.0.0'/>
@@ -4492,8 +4492,8 @@
         <provided namespace='java.package' name='javax.crypto' version='0.0.0'/>
         <provided namespace='java.package' name='java.sql' version='0.0.0'/>
         <provided namespace='java.package' name='java.util' version='0.0.0'/>
-        <provided namespace='java.package' name='java.nio.channels' version='0.0.0'/>
         <provided namespace='java.package' name='java.time.temporal' version='0.0.0'/>
+        <provided namespace='java.package' name='java.nio.channels' version='0.0.0'/>
         <provided namespace='java.package' name='org.w3c.dom.stylesheets' version='0.0.0'/>
         <provided namespace='java.package' name='java.nio.charset' version='0.0.0'/>
         <provided namespace='java.package' name='javax.sound.midi' version='0.0.0'/>
@@ -4514,15 +4514,15 @@
         <provided namespace='java.package' name='com.sun.jdi' version='0.0.0'/>
         <provided namespace='java.package' name='com.sun.security.jgss' version='0.0.0'/>
         <provided namespace='java.package' name='java.nio.charset.spi' version='0.0.0'/>
-        <provided namespace='java.package' name='java.util.spi' version='0.0.0'/>
         <provided namespace='java.package' name='java.text.spi' version='0.0.0'/>
+        <provided namespace='java.package' name='java.util.spi' version='0.0.0'/>
         <provided namespace='java.package' name='javax.management.timer' version='0.0.0'/>
         <provided namespace='java.package' name='java.security.spec' version='0.0.0'/>
         <provided namespace='java.package' name='java.nio.file.spi' version='0.0.0'/>
         <provided namespace='java.package' name='javax.xml.crypto.dsig.keyinfo' version='0.0.0'/>
         <provided namespace='java.package' name='javax.accessibility' version='0.0.0'/>
-        <provided namespace='java.package' name='javax.xml.namespace' version='0.0.0'/>
         <provided namespace='java.package' name='com.sun.source.tree' version='0.0.0'/>
+        <provided namespace='java.package' name='javax.xml.namespace' version='0.0.0'/>
         <provided namespace='java.package' name='java.awt.font' version='0.0.0'/>
         <provided namespace='java.package' name='java.security.interfaces' version='0.0.0'/>
         <provided namespace='java.package' name='com.sun.tools.attach.spi' version='0.0.0'/>
@@ -4714,36 +4714,6 @@
           </instruction>
         </instructions>
       </touchpointData>
-    </unit>
-    <unit id='org.freemarker.ide.eclipse.codefirst.feature.feature.group' version='1.0.0.202603260617' singleton='false'>
-      <update id='org.freemarker.ide.eclipse.codefirst.feature.feature.group' range='[0.0.0,1.0.0.202603260617)' severity='0'/>
-      <properties size='8'>
-        <property name='org.eclipse.equinox.p2.name' value='FreeMarker Code-First Editor'/>
-        <property name='org.eclipse.equinox.p2.description' value='Eclipse editor for FreeMarker Code-First templates (.ftlc) with syntax highlighting, validation, and outline.'/>
-        <property name='org.eclipse.equinox.p2.provider' value='FreeMarker Code-First'/>
-        <property name='org.eclipse.equinox.p2.type.group' value='true'/>
-        <property name='maven-groupId' value='org.freemarker.ide'/>
-        <property name='maven-artifactId' value='org.freemarker.ide.eclipse.codefirst.feature'/>
-        <property name='maven-version' value='1.0.0-SNAPSHOT'/>
-        <property name='maven-type' value='eclipse-feature'/>
-      </properties>
-      <provides size='1'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst.feature.feature.group' version='1.0.0.202603260617'/>
-      </provides>
-      <requires size='2'>
-        <required namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst' range='[1.0.0.202603260617,1.0.0.202603260617]'/>
-        <required namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst.feature.feature.jar' range='[1.0.0.202603260617,1.0.0.202603260617]'>
-          <filter>
-            (org.eclipse.update.install.features=true)
-          </filter>
-        </required>
-      </requires>
-      <touchpoint id='null' version='0.0.0'/>
-      <licenses size='1'>
-        <license uri='' url=''>
-          Apache License 2.0
-        </license>
-      </licenses>
     </unit>
     <unit id='org.eclipse.emf.ecore.xmi' version='2.16.0.v20190528-0725' generation='2'>
       <update id='org.eclipse.emf.ecore.xmi' range='[0.0.0,2.16.0.v20190528-0725)' severity='0'/>
@@ -5236,53 +5206,35 @@
         </instructions>
       </touchpointData>
     </unit>
-    <unit id='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617' generation='2'>
-      <update id='org.freemarker.ide.eclipse.codefirst' range='[0.0.0,1.0.0.202603260617)' severity='0'/>
-      <properties size='6'>
+    <unit id='org.freemarker.ide.eclipse.codefirst.feature.feature.group' version='1.0.0.202605011302' singleton='false'>
+      <update id='org.freemarker.ide.eclipse.codefirst.feature.feature.group' range='[0.0.0,1.0.0.202605011302)' severity='0'/>
+      <properties size='8'>
         <property name='org.eclipse.equinox.p2.name' value='FreeMarker Code-First Editor'/>
+        <property name='org.eclipse.equinox.p2.description' value='Eclipse editor for FreeMarker Code-First templates (.ftlc) with syntax highlighting, validation, and outline.'/>
         <property name='org.eclipse.equinox.p2.provider' value='FreeMarker Code-First'/>
+        <property name='org.eclipse.equinox.p2.type.group' value='true'/>
         <property name='maven-groupId' value='org.freemarker.ide'/>
-        <property name='maven-artifactId' value='org.freemarker.ide.eclipse.codefirst'/>
+        <property name='maven-artifactId' value='org.freemarker.ide.eclipse.codefirst.feature'/>
         <property name='maven-version' value='1.0.0-SNAPSHOT'/>
-        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='maven-type' value='eclipse-feature'/>
       </properties>
-      <provides size='5'>
-        <provided namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617'/>
-        <provided namespace='osgi.bundle' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617'/>
-        <provided namespace='java.package' name='org.freemarker.ide.eclipse.codefirst' version='0.0.0'/>
-        <provided namespace='osgi.identity' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617'>
-          <properties size='1'>
-            <property name='type' value='osgi.bundle'/>
-          </properties>
-        </provided>
-        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
+      <provides size='1'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst.feature.feature.group' version='1.0.0.202605011302'/>
       </provides>
-      <requires size='9'>
-        <required namespace='osgi.bundle' name='org.eclipse.ui' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.jface.text' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.ui.editors' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.ui.workbench.texteditor' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.core.resources' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.ui.views' range='0.0.0'/>
-        <required namespace='osgi.bundle' name='org.eclipse.ui.ide' range='0.0.0'/>
-        <requiredProperties namespace='osgi.ee' match='(&amp;(osgi.ee=JavaSE)(version=17))'>
-          <description>
-            org.freemarker.ide.eclipse.codefirst
-          </description>
-        </requiredProperties>
+      <requires size='2'>
+        <required namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst' range='[1.0.0.202605011302,1.0.0.202605011302]'/>
+        <required namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst.feature.feature.jar' range='[1.0.0.202605011302,1.0.0.202605011302]'>
+          <filter>
+            (org.eclipse.update.install.features=true)
+          </filter>
+        </required>
       </requires>
-      <artifacts size='1'>
-        <artifact classifier='osgi.bundle' id='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202603260617'/>
-      </artifacts>
-      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
-      <touchpointData size='1'>
-        <instructions size='1'>
-          <instruction key='manifest'>
-            Bundle-SymbolicName: org.freemarker.ide.eclipse.codefirst;singleton:=true&#xA;Bundle-Version: 1.0.0.202603260617
-          </instruction>
-        </instructions>
-      </touchpointData>
+      <touchpoint id='null' version='0.0.0'/>
+      <licenses size='1'>
+        <license uri='' url=''>
+          Apache License 2.0
+        </license>
+      </licenses>
     </unit>
     <unit id='org.eclipse.e4.core.di.extensions.supplier' version='0.16.300.v20220503-2248' singleton='false' generation='2'>
       <update id='org.eclipse.e4.core.di.extensions.supplier' range='[0.0.0,0.16.300.v20220503-2248)' severity='0'/>
@@ -5680,6 +5632,54 @@
         <instructions size='1'>
           <instruction key='manifest'>
             Bundle-SymbolicName: org.eclipse.e4.ui.workbench.swt;singleton:=true&#xA;Bundle-Version: 0.16.500.v20220506-1520
+          </instruction>
+        </instructions>
+      </touchpointData>
+    </unit>
+    <unit id='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202605011302' generation='2'>
+      <update id='org.freemarker.ide.eclipse.codefirst' range='[0.0.0,1.0.0.202605011302)' severity='0'/>
+      <properties size='6'>
+        <property name='org.eclipse.equinox.p2.name' value='FreeMarker Code-First Editor'/>
+        <property name='org.eclipse.equinox.p2.provider' value='FreeMarker Code-First'/>
+        <property name='maven-groupId' value='org.freemarker.ide'/>
+        <property name='maven-artifactId' value='org.freemarker.ide.eclipse.codefirst'/>
+        <property name='maven-version' value='1.0.0-SNAPSHOT'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+      </properties>
+      <provides size='5'>
+        <provided namespace='org.eclipse.equinox.p2.iu' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202605011302'/>
+        <provided namespace='osgi.bundle' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202605011302'/>
+        <provided namespace='java.package' name='org.freemarker.ide.eclipse.codefirst' version='0.0.0'/>
+        <provided namespace='osgi.identity' name='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202605011302'>
+          <properties size='1'>
+            <property name='type' value='osgi.bundle'/>
+          </properties>
+        </provided>
+        <provided namespace='org.eclipse.equinox.p2.eclipse.type' name='bundle' version='1.0.0'/>
+      </provides>
+      <requires size='9'>
+        <required namespace='osgi.bundle' name='org.eclipse.ui' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.core.runtime' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.jface.text' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.ui.editors' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.ui.workbench.texteditor' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.core.resources' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.ui.views' range='0.0.0'/>
+        <required namespace='osgi.bundle' name='org.eclipse.ui.ide' range='0.0.0'/>
+        <requiredProperties namespace='osgi.ee' match='(&amp;(osgi.ee=JavaSE)(version=17))'>
+          <description>
+            org.freemarker.ide.eclipse.codefirst
+          </description>
+        </requiredProperties>
+      </requires>
+      <artifacts size='1'>
+        <artifact classifier='osgi.bundle' id='org.freemarker.ide.eclipse.codefirst' version='1.0.0.202605011302'/>
+      </artifacts>
+      <touchpoint id='org.eclipse.equinox.p2.osgi' version='1.0.0'/>
+      <touchpointData size='1'>
+        <instructions size='1'>
+          <instruction key='manifest'>
+            Bundle-SymbolicName: org.freemarker.ide.eclipse.codefirst;singleton:=true&#xA;Bundle-Version: 1.0.0.202605011302
           </instruction>
         </instructions>
       </touchpointData>

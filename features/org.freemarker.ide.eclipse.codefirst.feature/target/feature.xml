@@ -2,7 +2,7 @@
 <feature
       id="org.freemarker.ide.eclipse.codefirst.feature"
       label="FreeMarker Code-First Editor"
-      version="1.0.0.202603260617"
+      version="1.0.0.202605011302"
       provider-name="FreeMarker Code-First">
 
    <description>
@@ -15,9 +15,9 @@
 
    <plugin
          id="org.freemarker.ide.eclipse.codefirst"
-         download-size="1727"
-         install-size="1939"
-         version="1.0.0.202603260617"
+         download-size="1739"
+         install-size="1953"
+         version="1.0.0.202605011302"
          unpack="false"/>
 
 </feature>
