@@ -57,17 +57,26 @@ public class CodeFirstConfiguration extends SourceViewerConfiguration {
         addSingleTokenPartition(reconciler, CodeFirstPartitionScanner.MULTI_LINE_COMMENT,
             colorManager.getColor(ColorManager.COMMENT), SWT.ITALIC);
 
-        // String literals
-        addSingleTokenPartition(reconciler, CodeFirstPartitionScanner.STRING_LITERAL,
-            colorManager.getColor(ColorManager.STRING), SWT.NONE);
+        // String literals — interpolation-aware so "hello ${name}" highlights inside.
+        DefaultDamagerRepairer stringDr = new DefaultDamagerRepairer(
+            new EmbeddedInterpolationScanner(colorManager, ColorManager.STRING));
+        reconciler.setDamager(stringDr, CodeFirstPartitionScanner.STRING_LITERAL);
+        reconciler.setRepairer(stringDr, CodeFirstPartitionScanner.STRING_LITERAL);
 
-        // Text blocks
-        addSingleTokenPartition(reconciler, CodeFirstPartitionScanner.TEXT_BLOCK,
-            colorManager.getColor(ColorManager.TEXT_BLOCK), SWT.NONE);
+        // Text blocks — same treatment as strings for embedded interpolations.
+        DefaultDamagerRepairer textBlockDr = new DefaultDamagerRepairer(
+            new EmbeddedInterpolationScanner(colorManager, ColorManager.TEXT_BLOCK));
+        reconciler.setDamager(textBlockDr, CodeFirstPartitionScanner.TEXT_BLOCK);
+        reconciler.setRepairer(textBlockDr, CodeFirstPartitionScanner.TEXT_BLOCK);
 
-        // Interpolations
-        addSingleTokenPartition(reconciler, CodeFirstPartitionScanner.INTERPOLATION,
-            colorManager.getColor(ColorManager.INTERPOLATION), SWT.NONE);
+        // Interpolations: same code rules as the default partition, but with
+        // the interpolation color used for unrecognised text — so the ${ } delimiters
+        // and plain identifiers stand out in orange while keywords/builtins/operators
+        // still highlight normally inside the expression.
+        DefaultDamagerRepairer interpolationDr = new DefaultDamagerRepairer(
+            new CodeFirstTokenScanner(colorManager, ColorManager.INTERPOLATION));
+        reconciler.setDamager(interpolationDr, CodeFirstPartitionScanner.INTERPOLATION);
+        reconciler.setRepairer(interpolationDr, CodeFirstPartitionScanner.INTERPOLATION);
 
         return reconciler;
     }

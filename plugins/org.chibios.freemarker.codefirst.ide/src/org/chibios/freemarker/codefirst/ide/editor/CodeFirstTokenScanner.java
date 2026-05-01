@@ -4,6 +4,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 import org.eclipse.jface.text.TextAttribute;
+import org.eclipse.jface.text.rules.ICharacterScanner;
 import org.eclipse.jface.text.rules.IRule;
 import org.eclipse.jface.text.rules.IToken;
 import org.eclipse.jface.text.rules.IWordDetector;
@@ -86,13 +87,27 @@ public class CodeFirstTokenScanner extends RuleBasedScanner {
     }
 
     public CodeFirstTokenScanner(ColorManager colorManager) {
+        this(colorManager, ColorManager.DEFAULT);
+    }
+
+    /**
+     * @param defaultColorKey color key used for unrecognised text (identifiers,
+     *                        whitespace, punctuation). Use {@link ColorManager#INTERPOLATION}
+     *                        when scanning inside {@code ${...}} so plain identifiers and
+     *                        the {@code ${}} delimiters take on the interpolation color.
+     */
+    public CodeFirstTokenScanner(ColorManager colorManager, String defaultColorKey) {
         Color keywordColor = colorManager.getColor(ColorManager.KEYWORD);
-        Color defaultColor = colorManager.getColor(ColorManager.DEFAULT);
+        Color defaultColor = colorManager.getColor(defaultColorKey);
         Color numberColor = colorManager.getColor(ColorManager.NUMBER);
+        Color operatorColor = colorManager.getColor(ColorManager.OPERATOR);
+        Color builtinColor = colorManager.getColor(ColorManager.BUILTIN);
 
         IToken keywordToken = new Token(new TextAttribute(keywordColor, null, SWT.BOLD));
         IToken defaultToken = new Token(new TextAttribute(defaultColor));
         IToken numberToken = new Token(new TextAttribute(numberColor));
+        IToken operatorToken = new Token(new TextAttribute(operatorColor));
+        IToken builtinToken = new Token(new TextAttribute(builtinColor));
 
         setDefaultReturnToken(defaultToken);
 
@@ -117,9 +132,11 @@ public class CodeFirstTokenScanner extends RuleBasedScanner {
         NumberRule numberRule = new NumberRule(numberToken);
 
         setRules(new IRule[] {
+            new BuiltinRule(builtinToken),
             wordRule,
             slashEndRule,
             numberRule,
+            new OperatorRule(operatorToken),
         });
     }
 
@@ -144,6 +161,81 @@ public class CodeFirstTokenScanner extends RuleBasedScanner {
         @Override
         public boolean isWordPart(char c) {
             return Character.isLetter(c);
+        }
+    }
+
+    /**
+     * Matches FreeMarker built-in access: {@code ?name} where name is one or more
+     * identifier characters. Plain {@code ?} or {@code ??} fall through to the
+     * operator rule.
+     */
+    private static class BuiltinRule implements IRule {
+        private final IToken token;
+
+        BuiltinRule(IToken token) {
+            this.token = token;
+        }
+
+        @Override
+        public IToken evaluate(ICharacterScanner scanner) {
+            int c = scanner.read();
+            if (c != '?') {
+                scanner.unread();
+                return Token.UNDEFINED;
+            }
+            int next = scanner.read();
+            if (next == ICharacterScanner.EOF || !isIdentifierPart((char) next)) {
+                if (next != ICharacterScanner.EOF) {
+                    scanner.unread();
+                }
+                scanner.unread();
+                return Token.UNDEFINED;
+            }
+            while (true) {
+                int c2 = scanner.read();
+                if (c2 == ICharacterScanner.EOF || !isIdentifierPart((char) c2)) {
+                    if (c2 != ICharacterScanner.EOF) {
+                        scanner.unread();
+                    }
+                    return token;
+                }
+            }
+        }
+
+        private static boolean isIdentifierPart(char c) {
+            return Character.isLetterOrDigit(c) || c == '_';
+        }
+    }
+
+    /**
+     * Matches one or more operator characters as a single token.
+     * Covers arithmetic, comparison, logical, bitwise, and the ?/: operators.
+     */
+    private static class OperatorRule implements IRule {
+        private static final String OP_CHARS = "+-*/%=<>!&|^~?:";
+
+        private final IToken token;
+
+        OperatorRule(IToken token) {
+            this.token = token;
+        }
+
+        @Override
+        public IToken evaluate(ICharacterScanner scanner) {
+            int c = scanner.read();
+            if (c == ICharacterScanner.EOF || OP_CHARS.indexOf((char) c) == -1) {
+                scanner.unread();
+                return Token.UNDEFINED;
+            }
+            while (true) {
+                int next = scanner.read();
+                if (next == ICharacterScanner.EOF || OP_CHARS.indexOf((char) next) == -1) {
+                    if (next != ICharacterScanner.EOF) {
+                        scanner.unread();
+                    }
+                    return token;
+                }
+            }
         }
     }
 }

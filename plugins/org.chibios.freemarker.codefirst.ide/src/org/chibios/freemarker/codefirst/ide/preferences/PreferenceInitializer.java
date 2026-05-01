@@ -20,6 +20,8 @@ public class PreferenceInitializer extends AbstractPreferenceInitializer {
         PreferenceConverter.setDefault(store, "color.textBlock",     new RGB(42, 0, 255));
         PreferenceConverter.setDefault(store, "color.interpolation", new RGB(200, 100, 0));
         PreferenceConverter.setDefault(store, "color.number",        new RGB(125, 125, 0));
+        PreferenceConverter.setDefault(store, "color.operator",      new RGB(100, 100, 100));
+        PreferenceConverter.setDefault(store, "color.builtin",       new RGB(0, 130, 130));
         PreferenceConverter.setDefault(store, "color.default",       new RGB(0, 0, 0));
     }
 }

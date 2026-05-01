@@ -21,17 +21,19 @@ public class ColorManager {
     public static final String DEFAULT = "default";
     public static final String NUMBER = "number";
     public static final String OPERATOR = "operator";
+    public static final String BUILTIN = "builtin";
 
     private static final Map<String, RGB> DEFAULT_COLORS = new HashMap<>();
     static {
         DEFAULT_COLORS.put(KEYWORD,       new RGB(127, 0, 85));     // dark magenta
         DEFAULT_COLORS.put(COMMENT,       new RGB(63, 127, 95));    // green
         DEFAULT_COLORS.put(STRING,        new RGB(42, 0, 255));     // blue
-        DEFAULT_COLORS.put(TEXT_BLOCK,     new RGB(42, 0, 255));     // blue
+        DEFAULT_COLORS.put(TEXT_BLOCK,    new RGB(42, 0, 255));     // blue
         DEFAULT_COLORS.put(INTERPOLATION, new RGB(200, 100, 0));    // orange
         DEFAULT_COLORS.put(DEFAULT,       new RGB(0, 0, 0));        // black
         DEFAULT_COLORS.put(NUMBER,        new RGB(125, 125, 0));    // olive
-        DEFAULT_COLORS.put(OPERATOR,      new RGB(0, 0, 0));        // black
+        DEFAULT_COLORS.put(OPERATOR,      new RGB(100, 100, 100));  // grey
+        DEFAULT_COLORS.put(BUILTIN,       new RGB(0, 130, 130));    // teal
     }
 
     private final Map<RGB, Color> colorTable = new HashMap<>();
