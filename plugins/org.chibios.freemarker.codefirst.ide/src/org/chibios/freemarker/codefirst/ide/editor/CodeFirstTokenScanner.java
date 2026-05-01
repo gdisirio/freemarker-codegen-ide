@@ -13,7 +13,6 @@ import org.eclipse.jface.text.rules.Token;
 import org.eclipse.jface.text.rules.WordRule;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.graphics.Color;
-import org.eclipse.swt.widgets.Display;
 import org.chibios.freemarker.codefirst.ide.preferences.ColorManager;
 
 /**
@@ -90,7 +89,6 @@ public class CodeFirstTokenScanner extends RuleBasedScanner {
         Color keywordColor = colorManager.getColor(ColorManager.KEYWORD);
         Color defaultColor = colorManager.getColor(ColorManager.DEFAULT);
         Color numberColor = colorManager.getColor(ColorManager.NUMBER);
-        Color operatorColor = colorManager.getColor(ColorManager.OPERATOR);
 
         IToken keywordToken = new Token(new TextAttribute(keywordColor, null, SWT.BOLD));
         IToken defaultToken = new Token(new TextAttribute(defaultColor));
