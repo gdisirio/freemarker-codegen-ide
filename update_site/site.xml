@@ -3,8 +3,8 @@
    <description name="FreeMarker Code-First Update Site">
       Eclipse update site for the FreeMarker Code-First Editor.
    </description>
-   <feature url="features/org.chibios.freemarker.codefirst.ide.feature_1.0.0.qualifier.jar"
-            id="org.chibios.freemarker.codefirst.ide.feature" version="1.0.0.qualifier">
+   <feature url="features/org.chibios.freemarker.codefirst.ide.feature_1.1.0.qualifier.jar"
+            id="org.chibios.freemarker.codefirst.ide.feature" version="1.1.0.qualifier">
       <category name="freemarker-codefirst"/>
    </feature>
    <category-def name="freemarker-codefirst" label="FreeMarker Code-First Editor">

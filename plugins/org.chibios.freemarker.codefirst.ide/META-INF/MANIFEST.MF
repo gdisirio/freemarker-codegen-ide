@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: FreeMarker Code-First Editor
 Bundle-SymbolicName: org.chibios.freemarker.codefirst.ide;singleton:=true
 Automatic-Module-Name: org.chibios.freemarker.codefirst.ide
-Bundle-Version: 1.0.0.qualifier
+Bundle-Version: 1.1.0.qualifier
 Bundle-Activator: org.chibios.freemarker.codefirst.ide.Plugin
 Bundle-Vendor: FreeMarker Code-First
 Require-Bundle: org.eclipse.ui,
