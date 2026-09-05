@@ -24,35 +24,29 @@ public class CodeFirstTokenScanner extends RuleBasedScanner {
 
     private static final Set<String> KEYWORDS = new HashSet<>();
     static {
-        // Block directives
+        // Block directives. A block is closed either by the generic "end", or by the "/something"
+        // form, which is matched by slashEndRule below.
         KEYWORDS.add("if");
         KEYWORDS.add("elseif");
         KEYWORDS.add("else");
-        KEYWORDS.add("endif");
         KEYWORDS.add("list");
-        KEYWORDS.add("endlist");
         KEYWORDS.add("items");
-        KEYWORDS.add("enditems");
         KEYWORDS.add("sep");
-        KEYWORDS.add("endsep");
         KEYWORDS.add("macro");
-        KEYWORDS.add("endmacro");
         KEYWORDS.add("function");
-        KEYWORDS.add("endfunction");
         KEYWORDS.add("switch");
-        KEYWORDS.add("endswitch");
         KEYWORDS.add("case");
         KEYWORDS.add("default");
         KEYWORDS.add("attempt");
         KEYWORDS.add("recover");
-        KEYWORDS.add("endattempt");
         KEYWORDS.add("autoesc");
-        KEYWORDS.add("endautoesc");
         KEYWORDS.add("noautoesc");
-        KEYWORDS.add("endnoautoesc");
+        KEYWORDS.add("into");
+        KEYWORDS.add("end");
 
         // Simple directives
         KEYWORDS.add("emit");
+        KEYWORDS.add("discard");
         KEYWORDS.add("import");
         KEYWORDS.add("include");
         KEYWORDS.add("assign");
@@ -128,6 +122,7 @@ public class CodeFirstTokenScanner extends RuleBasedScanner {
         slashEndRule.addWord("/attempt", keywordToken);
         slashEndRule.addWord("/autoesc", keywordToken);
         slashEndRule.addWord("/noautoesc", keywordToken);
+        slashEndRule.addWord("/into", keywordToken);
 
         NumberRule numberRule = new NumberRule(numberToken);
 
